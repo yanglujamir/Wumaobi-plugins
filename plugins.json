@@ -1,0 +1,42 @@
+[
+    {
+        "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
+        "fileHash": "sha256-bf290f09cec5ae650bd265e540864410ce9257b76e62633b6475e2bb738f7149",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/yanglujamir/Wumaobi-plugins",
+        "fileSize": 7367,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cloudburst",
+            "Luna712"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "ExampleProvider",
+        "description": "Lorem ipsum",
+        "url": "https://raw.githubusercontent.com/yanglujamir/Wumaobi-plugins/builds/ExampleProvider.cs3",
+        "name": "ExampleProvider"
+    },
+    {
+        "fileHash": "sha256-43322150498661fd2d1f4f494bbd4ee98c6cf6af6f7397159a0ae793c3eecd92",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/yanglujamir/Wumaobi-plugins",
+        "fileSize": 11906,
+        "status": 1,
+        "language": "zh",
+        "authors": [
+            "yanglujamir"
+        ],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 1,
+        "internalName": "WumaobiProvider",
+        "description": "Wumaobi video provider",
+        "url": "https://raw.githubusercontent.com/yanglujamir/Wumaobi-plugins/builds/WumaobiProvider.cs3",
+        "name": "WumaobiProvider"
+    }
+]
