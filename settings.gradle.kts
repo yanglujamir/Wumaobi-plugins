@@ -5,8 +5,10 @@ rootProject.name = "CloudstreamPlugins"
 
 val disabled = listOf<String>()
 
+include(":WumaobiProvider")
+
 File(rootDir, ".").eachDir { dir ->
-    if (!disabled.contains(dir.name) && File(dir, "build.gradle.kts").exists()) {
+    if (!disabled.contains(dir.name) && findProject(":${dir.name}") == null && File(dir, "build.gradle.kts").exists()) {
         include(dir.name)
     }
 }
