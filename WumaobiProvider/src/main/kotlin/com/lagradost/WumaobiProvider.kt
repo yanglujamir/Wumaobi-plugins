@@ -1,5 +1,7 @@
 package com.lagradost
 
+import com.lagradost.cloudstream3.*
+import com.lagradost.cloudstream3.app
 import android.content.Context
 import android.net.Uri
 import com.lagradost.cloudstream3.HomePageResponse
